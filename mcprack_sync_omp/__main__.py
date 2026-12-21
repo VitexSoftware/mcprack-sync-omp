@@ -11,7 +11,7 @@ from mcprack_client.cli import run_cli
 from mcprack_client.write import ConcurrentModification
 
 from .envfile import set_env
-from .paths import agent_dir, config_path, profile_name
+from .paths import agent_dir, config_path, profile_name, skills_dir
 
 TOKEN_VARIABLE = "MCPRACK_TOKEN"
 TOKEN_REFERENCE = "${" + TOKEN_VARIABLE + "}"
@@ -99,6 +99,7 @@ def main(argv: list[str] | None = None) -> int:
         transform_remote=sync.transform,
         after_sync=sync.after,
         strict_header_values=True,
+        resolve_skills_dir=skills_dir,
     )
 
 

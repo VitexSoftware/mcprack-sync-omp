@@ -19,7 +19,7 @@ Architecture: all
 Depends:
  ${misc:Depends},
  ${python3:Depends},
- python3-mcprack-client (>= 1.4.0),
+ python3-mcprack-client (>= 1.6.0),
 Enhances: oh-my-pi
 Description: set up the MCP servers of oh-my-pi (omp) from mcprack
  Fetches the user's selected MCP servers from a mcprack instance and merges

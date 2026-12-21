@@ -42,3 +42,7 @@ def agent_dir() -> Path:
 
 def config_path() -> Path:
     return agent_dir() / "mcp.json"
+
+
+def skills_dir() -> Path:
+    return agent_dir() / "skills"

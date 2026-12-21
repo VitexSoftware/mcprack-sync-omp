@@ -1,5 +1,7 @@
 mcprack-sync-omp (1.0.0-1) UNRELEASED; urgency=medium
 
+  * Sync the Agent Skills selected in mcprack into oh-my-pi's agent/skills;
+    scripts only after "configure --allow-skill-scripts" (vitex#348).
   * Initial release - sync MCP servers from mcprack into oh-my-pi (vitex#362).
 
  -- Vítězslav Dvořák <info@vitexsoftware.cz>  Mon, 21 Dec 2026 12:00:00 +0100

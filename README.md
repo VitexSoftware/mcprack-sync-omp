@@ -61,6 +61,15 @@ mcprack-sync-omp status
   references, no header value that omp would run as a command (`!…`) or replace
   by an environment variable; otherwise nothing is written.
 
+## Agent Skills
+
+`sync` also writes the skills you selected in mcprack into `~/.omp/agent/skills` (the active profile's `agent/skills`).
+A skill directory you made yourself is never overwritten or removed; only the
+skills mcprack put there are. Skip skills with `sync --no-skills`.
+
+Scripts inside skills are programs your agent may run, so they are synced only
+after `mcprack-sync-omp configure --allow-skill-scripts` on that machine.
+
 ## Automatic updates
 
 ```bash
