@@ -1,0 +1,31 @@
+Source: mcprack-sync-omp
+Section: utils
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-python,
+ pybuild-plugin-pyproject,
+ python3-all,
+ python3-setuptools,
+Standards-Version: 4.7.0
+Homepage: https://github.com/VitexSoftware/mcprack-sync-omp
+Vcs-Git: https://github.com/VitexSoftware/mcprack-sync-omp.git
+Vcs-Browser: https://github.com/VitexSoftware/mcprack-sync-omp
+Rules-Requires-Root: no
+
+Package: mcprack-sync-omp
+Architecture: all
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ python3-mcprack-client (>= 1.4.0),
+Enhances: oh-my-pi
+Description: set up the MCP servers of oh-my-pi (omp) from mcprack
+ Fetches the user's selected MCP servers from a mcprack instance and merges
+ them into mcp.json of oh-my-pi, a terminal coding agent. The configuration
+ holds no secrets: the API token is kept in omp's .env file.
+ The user's own servers and settings stay. Honours omp profiles and
+ PI_CODING_AGENT_DIR. Includes an optional systemd user timer.
+ .
+ oh-my-pi itself is installed separately.

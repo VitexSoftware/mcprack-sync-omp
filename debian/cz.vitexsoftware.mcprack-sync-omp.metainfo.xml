@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="console-application">
+  <id>cz.vitexsoftware.mcprack-sync-omp</id>
+  <name>mcprack-sync-omp</name>
+  <summary>Set up the MCP servers of oh-my-pi from mcprack</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="cz.vitexsoftware">
+    <name>VitexSoftware</name>
+  </developer>
+  <icon type="stock">mcprack-sync-omp</icon>
+  <releases>
+    <release version="1.0.0" date="2026-12-21"/>
+  </releases>
+  <description>
+    <p>
+      Fetches the user's MCP server selection from a mcprack catalog and merges
+      it into the configuration of the oh-my-pi (omp) coding agent. An optional
+      systemd user timer keeps the configuration up to date hourly.
+    </p>
+  </description>
+  <url type="homepage">https://github.com/VitexSoftware/mcprack-sync-omp</url>
+  <provides>
+    <binary>mcprack-sync-omp</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+    <category>Development</category>
+  </categories>
+</component>

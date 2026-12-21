@@ -1,0 +1,5 @@
+mcprack-sync-omp (1.0.0-1) UNRELEASED; urgency=medium
+
+  * Initial release - sync MCP servers from mcprack into oh-my-pi (vitex#362).
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Mon, 21 Dec 2026 12:00:00 +0100
