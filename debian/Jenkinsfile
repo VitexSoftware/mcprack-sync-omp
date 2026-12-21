@@ -3,14 +3,12 @@
 // Current version of this Pipeline https://github.com/VitexSoftware/BuildImages/blob/main/Test/Jenkinsfile
 
 String[] distributions = [
-			// python3-mcprack-client is published only for trixie (checked 2026-12-21,
-			// also missing for forky); this package needs >= 1.4.0.
-			// enable the others once it is available there.
-			// 'debian:bookworm',
+			'debian:bookworm',
 			'debian:trixie',
+			// python3-mcprack-client (>= 1.4.0) is not published for these (checked 2026-12-21):
 			// 'debian:forky',
 			// 'ubuntu:jammy',
-			// 'ubuntu:noble',
+			'ubuntu:noble',
 			// 'ubuntu:resolute',
 ]
 
