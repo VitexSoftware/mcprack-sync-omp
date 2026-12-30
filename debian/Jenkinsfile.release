@@ -9,7 +9,7 @@ String[] distributions = [
 			// python3-mcprack-client (>= 1.4.0) is not published for these (checked 2026-12-21):
 			// 'ubuntu:jammy',
 			'ubuntu:noble',
-			// 'ubuntu:resolute',
+			'ubuntu:resolute',
 ]
 
 String vendor = 'vitexsoftware'
