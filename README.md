@@ -90,6 +90,35 @@ terminal you are offered the hourly systemd user timer.
 systemctl --user enable --now mcprack-sync-omp.timer
 ```
 
+## Windows
+
+In PowerShell:
+
+```powershell
+winget install --id astral-sh.uv -e
+```
+
+Then in a new PowerShell window, where `uv` is on `PATH`:
+
+```powershell
+uv tool install mcprack-sync-omp
+uvx mcprack-sync-omp configure --url https://mcprack.example.com
+uvx mcprack-sync-omp sync
+```
+
+`configure` asks for your personal API token; do not put it on the command line.
+A `sync` in a terminal offers an hourly scheduled task. To remove it:
+
+```powershell
+schtasks /Delete /TN mcprack-sync-omp /F
+```
+
+- Synced configuration: `%USERPROFILE%\.omp\agent\mcp.json`
+- Tool settings, including the token: `%USERPROFILE%\.config\mcprack\client.env`
+
+These files are protected by the permissions of your user profile; there are no
+Unix file modes on Windows.
+
 ## License
 
 MIT

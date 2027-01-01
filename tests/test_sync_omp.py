@@ -1,5 +1,6 @@
 """mcprack-sync-omp end to end with a faked mcprack answer."""
 
+import os
 import copy
 import json
 import stat
@@ -78,7 +79,7 @@ def test_set_env_keeps_other_lines(home):
     target.write_text("# mine\nOTHER=1\nMCPRACK_TOKEN=old\nMCPRACK_TOKEN=older\n", encoding="utf-8")
     assert set_env(target, {"MCPRACK_TOKEN": "new"}) == ["MCPRACK_TOKEN"]
     assert target.read_text(encoding="utf-8") == "# mine\nOTHER=1\nMCPRACK_TOKEN=new\n"
-    assert mode(target) == 0o600
+    assert os.name == "nt" or mode(target) == 0o600
     assert set_env(target, {"MCPRACK_TOKEN": "new"}) == []
 
 
@@ -94,7 +95,7 @@ def test_sync_keeps_the_token_out_of_mcp_json(home, answer):
     assert "tok123" not in config.read_text(encoding="utf-8")
     env = home / ".omp/agent/.env"
     assert env.read_text(encoding="utf-8") == "MCPRACK_TOKEN=tok123\n"
-    assert mode(env) == 0o600
+    assert os.name == "nt" or mode(env) == 0o600
 
 
 def test_users_settings_and_servers_survive(home, answer):
